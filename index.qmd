@@ -19,11 +19,14 @@ css: styles.css
 <section id="special-section">
 Welcome to my website!<br>
 
-I’m a PhD candidate in the [Department of Applied Economics](https://apec.umn.edu/) at the University of Minnesota. My fields of interest include food and agricultural economics, consumer economics, empirical IO, and environmental economics.
+I’m a Postdoctoral Researcher in the [Department of Agricultural Economics and Agribusiness](https://www.lsu.edu/agriculture/agecon/) at Louisiana State University.
 
-My research addresses complex and topical economic problems in food and agricultural markets, focusing on the impact of climate shocks on agrifood systems and farmland consolidation, as well as the effects of food price inflation on retail landscapes and consumer welfare.
+My research lies at the intersection of food and agricultural economics, consumer economics, and environmental economics. I study how environmental shocks affect agricultural production and agrifood supply chains, and how food price changes shape consumer behavior, diet quality, and welfare.
 
-Here is the latest version of my <a href="CV_Cai.pdf" target="_blank">CV</a>.
+I received my PhD in [Applied Economics](https://apec.umn.edu/) from the University of Minnesota in 2025.
+
+
+Here is my <a href="CV_Cai.pdf" target="_blank">CV</a>.
 
 Email: <a href="mailto:cai00154@umn.edu">cai00154@umn.edu</a>
 </section>

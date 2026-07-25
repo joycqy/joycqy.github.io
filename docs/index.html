@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.33">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Qingyin Cai</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -35,10 +41,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5bf7ca59d8cc7f7a8155307016a58e21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ac0736a001710a4fa0ecebb87fc17339.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -101,10 +107,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">TEACHING</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./resources.html"> 
-<span class="menu-text">RESOURCES</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./CV_Cai.pdf" target="_blank"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -148,9 +150,10 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-anchor-id="section"></h2>
 <section id="special-section">
 <p>Welcome to my website!<br></p>
-<p>I’m a PhD candidate in the <a href="https://apec.umn.edu/">Department of Applied Economics</a> at the University of Minnesota. My fields of interest include food and agricultural economics, consumer economics, empirical IO, and environmental economics.</p>
-<p>My research addresses complex and topical economic problems in food and agricultural markets, focusing on the impact of climate shocks on agrifood systems and farmland consolidation, as well as the effects of food price inflation on retail landscapes and consumer welfare.</p>
-<p>Here is the latest version of my <a href="CV_Cai.pdf" target="_blank">CV</a>.</p>
+<p>I’m a Postdoctoral Researcher in the <a href="https://www.lsu.edu/agriculture/agecon/">Department of Agricultural Economics and Agribusiness</a> at Louisiana State University.</p>
+<p>My research lies at the intersection of food and agricultural economics, consumer economics, and environmental economics. I study how environmental shocks affect agricultural production and agrifood supply chains, and how food price changes shape consumer behavior, diet quality, and welfare.</p>
+<p>I received my PhD in <a href="https://apec.umn.edu/">Applied Economics</a> from the University of Minnesota in 2025.</p>
+<p>Here is my <a href="CV_Cai.pdf" target="_blank">CV</a>.</p>
 Email: <a href="mailto:cai00154@umn.edu">cai00154@umn.edu</a>
 </section>
 
@@ -203,13 +206,14 @@ Email: <a href="mailto:cai00154@umn.edu">cai00154@umn.edu</a>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

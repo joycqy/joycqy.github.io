@@ -1,9 +1,222 @@
-/* css styles */
-a {
-    color: black;
-  }
+/* ============================================================
+   Qingyin Cai — site styles
+   ============================================================ */
 
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  /* ---- palette ---- */
+  --ink:      #1f1f1f;   /* body text, coauthors, status lines */
+  --muted:    #5f6368;   /* secondary notes                    */
+  --rule:     #dadce0;   /* hairlines                          */
+  --link:     #2c4a7d;   /* paper titles and links (navy)      */
+  --abstract: #2c6e80;   /* the [Abstract] toggle (teal)       */
+  --bullet:   #3c3c3c;   /* square bullet                      */
+
+  --font-body: 'Roboto', Arial, Helvetica, sans-serif;
+
+  /* ---- sizes: nudge these two to scale the whole page ---- */
+  --size-title: 0.97rem;
+  --size-body:  0.92rem;
+
+  /* ---- how wide the content runs; delete the max-width
+          line in .research below to use the full window ---- */
+  --measure: 82rem;
+}
+
+/* ---------- global ---------- */
+
+body,
+h1, h2, h3, h4, h5, h6,
+.navbar,
+.navbar-brand,
+.nav-link {
+  font-family: var(--font-body);
+}
+
+body {
+  color: var(--ink);
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
 
 #special-section p {
-  margin-bottom: 1.5em; /* Adjust as needed */
+  margin-bottom: 1.5em;
+}
+
+/* ============================================================
+   Research page
+   ============================================================ */
+
+.research {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+/* Section headings: Publications / Working Papers / Work in Progress */
+.research h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.5rem;
+  margin: 4rem 0 1.5rem;   /* gap between sections — tune this number */
+}
+
+/* Only the very first heading on the page skips the big gap.
+   Note: Quarto wraps each `##` in its own <section>, so `h2:first-of-type`
+   would match every heading — it has to be scoped to the first section. */
+.research > h2:first-child,
+.research > section:first-child > h2 {
+  margin-top: 0.5rem;
+}
+
+/* ---------- one entry ---------- */
+
+.paper {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Small square bullet */
+.paper::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  background: var(--bullet);
+}
+
+/* Title bold and navy, whether or not it is a link */
+.paper-title {
+  font-size: var(--size-title);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--link);
+  margin: 0;
+}
+
+.paper-title a {
+  color: var(--link);
+  font-weight: 700;   /* the theme resets link weight — keep it bold */
+}
+
+/* Coauthors inline, plain black, not bold */
+.paper-authors {
+  font-weight: 400;
+  color: var(--ink);
+}
+
+/* Status / journal line, journal name bold italic */
+.paper-venue {
+  font-size: var(--size-body);
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0.1rem 0 0;
+}
+
+.journal {
+  font-weight: 700;
+  font-style: italic;
+}
+
+.paper-note {
+  font-size: var(--size-body);
+  color: var(--muted);
+  margin: 0.15rem 0 0;
+}
+
+/* ---------- [Abstract] show / hide ---------- */
+/* A hidden checkbox drives this — no JavaScript. The label sits inline
+   at the end of the journal line, like [ungated WP]. */
+
+.abs-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+}
+
+.abs-wrap {
+  font-weight: 400;
+  font-size: var(--size-body);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.abs-label {
+  cursor: pointer;
+  color: var(--abstract);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin: 0;
+  font-weight: 400;
+}
+
+.abs-label:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Focus ring, wherever the label happens to sit */
+.abs-toggle:focus-visible ~ .paper-title .abs-label,
+.abs-toggle:focus-visible ~ .paper-venue .abs-label {
+  outline: 2px solid var(--abstract);
+  outline-offset: 2px;
+}
+
+.abs-body {
+  display: none;
+}
+
+.abs-toggle:checked ~ .abs-body {
+  display: block;
+}
+
+.abs-body p {
+  margin: 0.5rem 0 0;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--rule);
+  font-size: var(--size-body);
+  line-height: 1.6;
+  color: var(--ink);
+  text-align: justify;
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 600px) {
+  .research h2 { font-size: 1.25rem; margin-top: 3rem; }
+  .paper       { padding-left: 1.2rem; }
+  .abs-body p  {
+    text-align: left;
+    padding-left: 0.7rem;
+  }
+}
+
+/* ============================================================
+   Tighter rhythm for short pages (add .tight beside .research)
+   ============================================================ */
+
+.research.tight h2 {
+  margin-top: 2.5rem;
+}
+
+.research.tight .paper {
+  margin-bottom: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .research.tight h2 { margin-top: 2rem; }
 }

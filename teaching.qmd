@@ -1,47 +1,35 @@
+---
+pagetitle: "Teaching"
+css: styles.css
+---
 
-::: {.column-page}
+::: {.research .tight}
 
 ## Instructor
-**University of Minnesota** (Minnesota, United States)
 
-- Graduate Course
-  - Introduction to R Statistical Analysis Software: Summer 2025
-    - [Lecture 0](Lec0.html)
-    - [Lecture 1](Lec1.html)
-    - [Lecture 2](Lec2.html)
-    - [Lecture 3](Lec3.html)
-    - [Lecture 4](Lec4.html); [Exercise](Lec4_exercise.html)
-    - [Lecture 5](Lec5.html)
-    
-
+<div class="paper"><p class="paper-title">Introduction to R Statistical Analysis Software <span class="paper-authors">(Graduate)</span></p><div class="paper-venue">University of Minnesota &middot; Summer 2025</div></div>
 
 ## Guest Lecturer
 
-**University of Minnesota** (Minnesota, United States)
+<div class="paper"><p class="paper-title">APEC 8803: Applied Consumer Theory <span class="paper-authors">(Graduate)</span></p><div class="paper-venue">University of Minnesota &middot; Fall 2024</div></div>
 
-- Graduate Course
-  - APEC 8803 Applied Consumer Theory: Fall 2024
-
-**Institution Commercial Development International Business School** (Shanghai, China)
-
-- Graduate Course
-  - Welfare Economics: Fall 2020
-
+<div class="paper"><p class="paper-title">Welfare Economics <span class="paper-authors">(Graduate)</span></p><div class="paper-venue">Institution Commercial Development International Business School, Shanghai &middot; Fall 2020</div></div>
 
 ## Teaching Assistant
 
-**Zhejiang University** (Hangzhou, China)
+<div class="paper"><p class="paper-title">Field Survey and Questionnaire Design <span class="paper-authors">(Graduate)</span></p><div class="paper-venue">Zhejiang University &middot; Spring 2019</div></div>
 
-- Graduate Course
-  - Field Survey and Questionnaire Design: Spring 2019
+<div class="paper"><p class="paper-title">Insurance Economics <span class="paper-authors">(Undergraduate)</span></p><div class="paper-venue">Zhejiang University &middot; Fall 2018</div></div>
 
-- <span style="margin-top: 20px; display: block;"> Undergraduate Course 
-  - Insurance Economics: Fall 2018
-  - Social Insurance: Fall 2017, Spring 2020
+<div class="paper"><p class="paper-title">Social Insurance <span class="paper-authors">(Undergraduate)</span></p><div class="paper-venue">Zhejiang University &middot; Fall 2017, Spring 2020</div></div>
 
-## Mentor
+## Mentoring
 
-**University of Minnesota** (Minnesota, United States)
+<div class="paper"><p class="paper-title">Incoming Ph.D. Student Mentor <span class="paper-authors">(Department of Applied Economics)</span></p><div class="paper-venue">University of Minnesota &middot; 2022&ndash;2024</div></div>
 
-- Incoming Ph.D. Student Mentor, Deparment of Applied Economcis: 2022-2024
+<!-- TEMPLATE — course with a syllabus or evaluation link, in the same
+     bracketed style as [Abstract] on the research page.
+<div class="paper"><p class="paper-title">Course Title <span class="paper-authors">(Graduate)</span></p><div class="paper-venue">Institution &middot; Term <span class="abs-wrap">[<a href="URL">Syllabus</a>]</span></div></div>
+-->
 
+:::

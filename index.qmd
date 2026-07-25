@@ -1,12 +1,11 @@
 ---
-title: "Qingyin Cai"
 image: Cai_headshot.jpg
 about:
   template: trestles
   image-shape: rectangle
   image-width: 16em
   links:
-    - url: "mailto:cai00154@umn.edu"
+    - url: "mailto:qingyincai@agcenter.lsu.edu"
       icon: envelope
     - icon: twitter
       url: "https://x.com/QingyinCai"
@@ -28,5 +27,5 @@ I received my PhD in [Applied Economics](https://apec.umn.edu/) from the Univers
 
 Here is my <a href="CV_Cai.pdf" target="_blank">CV</a>.
 
-Email: <a href="mailto:cai00154@umn.edu">cai00154@umn.edu</a>
+Email: <a href="mailto:qingyincai@agcenter.lsu.edu">qingyincai@agcenter.lsu.edu</a>
 </section>

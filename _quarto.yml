@@ -15,7 +15,7 @@ website:
       - text: "TEACHING"
         href: teaching.qmd
       - text: "CV"
-        href: CV_Cai.pdf
+        href: assets/cv/CV_Cai_Dec2026.pdf
         target: _blank  # This line makes the CV open in a new tab or window
 
 format:

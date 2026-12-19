@@ -109,7 +109,9 @@ a:hover {
 
 .paper-title a {
   color: var(--link);
-  font-weight: 700;   /* the theme resets link weight — keep it bold */
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;   /* optional: a small gap under the text */
 }
 
 /* Coauthors inline, plain black, not bold */

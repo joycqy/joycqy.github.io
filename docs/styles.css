@@ -109,9 +109,7 @@ a:hover {
 
 .paper-title a {
   color: var(--link);
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;   /* optional: a small gap under the text */
+  font-weight: 700; 
 }
 
 /* Coauthors inline, plain black, not bold */
